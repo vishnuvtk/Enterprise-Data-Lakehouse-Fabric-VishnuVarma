@@ -1185,9 +1185,3 @@ This project successfully demonstrates a modern enterprise lakehouse architectur
 
 ---
 
-# Author
-
-**Vishnu Varma**
-
-Project: **Enterprise Data Lakehouse using Microsoft Fabric**  
-Bootcamp Project - 4
